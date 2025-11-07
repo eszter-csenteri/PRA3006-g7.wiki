@@ -10,3 +10,5 @@ Things to look at:
 - radiation damage
 
 Dissociation temperature?
+
+Photomodulation as targeting protein aggregates in AD: https://onlinelibrary.wiley.com/doi/10.1002/agt2.70020
